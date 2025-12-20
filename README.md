@@ -6,7 +6,7 @@ Welcome to my GitHub Account
 I am deeply passionate about artificial intelligence and its applications. As a diligent individual<br>with robust communication skills, I thrive on exploring innovative machine learning and software<br>engineering concepts. My adaptability allows me to swiftly acclimate to diverse environments.<br>
 
 #### How to reach me:
-<img src="https://img.shields.io/badge/supul.19@cse.mrt.ac.lk-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" href="supul.19@cse.mrt.ac.lk">    <a  href="https://www.instagram.com/supl.a/"><img src="https://img.shields.io/badge/@supla_-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white"></a>   <a href="https://www.linkedin.com/in/supul-pushpakumara-323a38151"><img src="https://img.shields.io/badge/supul kalhara-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" ></a>   <a  href="https://medium.com/@supul9229kalhara"><img src="https://img.shields.io/badge/@supulkalhara-%2312100E.svg?&style=for-the-badge&logo=medium&logoColor=white"></a>
+<img src="https://img.shields.io/badge/supul9229kalhara@gmail.com-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" href="supul.19@cse.mrt.ac.lk">    <a  href="https://www.instagram.com/supl.a/"><img src="https://img.shields.io/badge/@supla_-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white"></a>   <a href="https://www.linkedin.com/in/supul-pushpakumara-323a38151"><img src="https://img.shields.io/badge/supul kalhara-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" ></a>   <a  href="https://medium.com/@supul9229kalhara"><img src="https://img.shields.io/badge/@supulkalhara-%2312100E.svg?&style=for-the-badge&logo=medium&logoColor=white"></a>
 
 ---
 
