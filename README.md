@@ -16,7 +16,7 @@ I study how LLM inference should be routed, scheduled and served when GPU capaci
 ## Publication
 
 **SinFUND and SinOCR: Benchmarks for Sinhala Handwritten OCR and Template-Free Form Understanding**<br>
-K. Gunathilaka, D. Hewagama, **S. Pushpakumara**, T. D. Ambegoda. Preprint, under review, 2025.<br>
+K. Gunathilaka, D. Hewagama, **S. Pushpakumara**, T. D. Ambegoda. Preprint, arXiv:xxxx.xxxxx.<br>
 [Research Square](https://www.researchsquare.com/article/rs-6976719/v1) · DOI [10.21203/rs.3.rs-6976719/v1](https://doi.org/10.21203/rs.3.rs-6976719/v1)
 
 Two benchmarks: 100 annotated Sinhala forms (SinFUND), and 100,000 printed-text images in 200 fonts plus 1,135 handwritten images (SinOCR). A TrOCR-style model reached a handwritten character error rate of 0.53, against 0.75 for Google Cloud Vision.
